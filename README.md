@@ -1,6 +1,6 @@
 # jorizenriquez.me
 
-Personal developer portfolio for **Joriz Enriquez** (`@roam-cmd`), showcasing full-stack projects, technical skills, certifications, and interactive WebGL graphics.
+Personal developer portfolio for **Me** (`@roam-cmd`), showcasing full-stack projects, technical skills, certifications, and interactive WebGL graphics.
 
 Live site: **https://jorizenriquez.me**
 
