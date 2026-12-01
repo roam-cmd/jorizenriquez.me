@@ -111,7 +111,7 @@ export function ContactSection() {
                         className="h-3.5 w-3.5 text-[var(--accent)]"
                         aria-hidden="true"
                       />
-                      <span>View CV</span>
+                      <span>View Resume</span>
                     </a>
                   </CodeRevealItem>
 
