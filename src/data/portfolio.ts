@@ -311,8 +311,8 @@ export const projects: ProjectItem[] = [
 </ReactFlow>`,
   },
   {
-    id: 'assay-coin',
-    title: 'Assay Coin',
+    id: 'nine-wards',
+    title: 'Nine Wards',
     origin: 'Full-Stack Project',
     period: 'October 2026 – Present',
     tagline:
@@ -332,8 +332,9 @@ export const projects: ProjectItem[] = [
     challenges:
       'Placeholder case-study note: Expand with details on balancing asymmetric financial personas and procedural board pacing.',
     outcomes:
-      'Currently in active development; public repository or live URL will be linked once available.',
-    linkNote: 'Link coming soon',
+      'Deployed live at ninewards.duckdns.org with source code hosted on GitHub and ongoing active development.',
+    repoUrl: 'https://github.com/roam-cmd/finance-sim',
+    demoUrl: 'https://ninewards.duckdns.org/',
     previewVariant: 'grid',
     previewFile: 'board_sim.py',
     previewCode: `# Procedural 9x9 city board

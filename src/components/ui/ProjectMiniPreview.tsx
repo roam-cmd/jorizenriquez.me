@@ -23,13 +23,13 @@ const DARK_PREVIEW_TOKEN_CLASS: Record<TokenType, string> = {
   plain: 'text-[var(--preview-fg)]',
 }
 
-const ASSAY_ACCENT_CELLS = [
+const NINE_WARDS_ACCENT_CELLS = [
   { x: 40, y: 20, opacity: 0.52 },
   { x: 40, y: 30, opacity: 0.52 },
   { x: 50, y: 50, opacity: 0.52 },
 ]
 
-const ASSAY_BRIGHT_CELLS = [
+const NINE_WARDS_BRIGHT_CELLS = [
   { x: 0, y: 0 },
   { x: 50, y: 0 },
   { x: 10, y: 10 },
@@ -321,7 +321,7 @@ function renderMiniMockup(projectId: string) {
         </div>
       )
 
-    case 'assay-coin':
+    case 'nine-wards':
       return (
         <div className="grid h-full grid-cols-12 items-center gap-2.5 p-2.5">
           <div className="col-span-6 flex items-center justify-center">
@@ -334,7 +334,7 @@ function renderMiniMockup(projectId: string) {
               >
                 <defs>
                   <pattern
-                    id="assay-grid-pattern"
+                    id="nine-wards-grid-pattern"
                     width="10"
                     height="10"
                     patternUnits="userSpaceOnUse"
@@ -350,9 +350,9 @@ function renderMiniMockup(projectId: string) {
                 <rect
                   width="88"
                   height="88"
-                  fill="url(#assay-grid-pattern)"
+                  fill="url(#nine-wards-grid-pattern)"
                 />
-                {ASSAY_BRIGHT_CELLS.map((cell, i) => (
+                {NINE_WARDS_BRIGHT_CELLS.map((cell, i) => (
                   <rect
                     key={i}
                     x={cell.x}
@@ -363,7 +363,7 @@ function renderMiniMockup(projectId: string) {
                     fill="rgba(255,255,255,0.24)"
                   />
                 ))}
-                {ASSAY_ACCENT_CELLS.map((cell, i) => (
+                {NINE_WARDS_ACCENT_CELLS.map((cell, i) => (
                   <rect
                     key={i}
                     x={cell.x}
