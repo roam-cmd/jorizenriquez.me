@@ -443,60 +443,63 @@ function renderMiniMockup(projectId: string) {
             </div>
           </div>
 
-          {/* 12-week Activity Heatmap */}
+          {/* Activity Heatmap (true square cells) */}
           <div className="rounded-md border border-white/10 bg-[var(--preview-chrome)] px-2 py-1.5">
             <div className="mb-1 flex items-center justify-between font-mono text-[7px]">
               <span className="text-[var(--preview-fg)]">Activity Heatmap</span>
               <span className="text-[var(--preview-muted)]">12w</span>
             </div>
             <svg
-              viewBox="0 0 118 28"
-              className="h-7 w-full"
-              preserveAspectRatio="none"
+              viewBox="0 0 166 33"
+              className="mx-auto block h-[36px] w-auto max-w-full"
+              preserveAspectRatio="xMidYMid meet"
               aria-hidden="true"
             >
               <defs>
                 <pattern
                   id="before48-heatmap"
-                  width="10"
+                  width="7"
                   height="7"
                   patternUnits="userSpaceOnUse"
                 >
                   <rect
-                    width="8"
+                    width="5"
                     height="5"
                     rx="1"
                     fill="rgba(255,255,255,0.1)"
                   />
                 </pattern>
               </defs>
-              <rect width="118" height="28" fill="url(#before48-heatmap)" />
-              <rect
-                x="110"
-                y="14"
-                width="8"
-                height="5"
-                rx="1"
-                fill="var(--preview-accent)"
-              />
-              <rect
-                x="100"
-                y="7"
-                width="8"
-                height="5"
-                rx="1"
-                fill="var(--preview-accent)"
-                fillOpacity="0.45"
-              />
-              <rect
-                x="90"
-                y="21"
-                width="8"
-                height="5"
-                rx="1"
-                fill="var(--preview-accent)"
-                fillOpacity="0.3"
-              />
+              <rect width="166" height="33" fill="url(#before48-heatmap)" />
+              {[
+                { x: 14, y: 7, o: 0.35 },
+                { x: 21, y: 14, o: 0.6 },
+                { x: 35, y: 21, o: 0.35 },
+                { x: 49, y: 7, o: 0.8 },
+                { x: 49, y: 14, o: 0.45 },
+                { x: 63, y: 28, o: 0.35 },
+                { x: 77, y: 0, o: 0.55 },
+                { x: 84, y: 7, o: 0.8 },
+                { x: 98, y: 21, o: 0.45 },
+                { x: 112, y: 14, o: 0.65 },
+                { x: 126, y: 7, o: 0.35 },
+                { x: 133, y: 21, o: 0.8 },
+                { x: 147, y: 14, o: 0.55 },
+                { x: 154, y: 7, o: 0.8 },
+                { x: 161, y: 14, o: 1 },
+                { x: 161, y: 21, o: 0.5 },
+              ].map((cell, idx) => (
+                <rect
+                  key={idx}
+                  x={cell.x}
+                  y={cell.y}
+                  width="5"
+                  height="5"
+                  rx="1"
+                  fill="var(--preview-accent)"
+                  fillOpacity={cell.o}
+                />
+              ))}
             </svg>
           </div>
 
