@@ -66,6 +66,7 @@ export interface ProjectItem {
   outcomes: string
   repoUrl?: string
   demoUrl?: string
+  demoLabel?: string
   linkNote?: string
   previewVariant: 'editor' | 'topology' | 'grid'
   previewFile: string
@@ -341,6 +342,40 @@ export const projects: ProjectItem[] = [
 def build_city(seed: int, role: str):
   grid = gen_grid(9, 9, seed)
   return apply_persona(grid, role)`,
+  },
+  {
+    id: 'before48',
+    title: 'Before48',
+    origin: 'Mobile Project',
+    period: 'December 2026',
+    tagline:
+      'Standalone Android scheduler turning screenshots & trials into tasks, .ics events, and 48h cancel alerts.',
+    summary:
+      'An offline-first Android productivity utility that extracts events, checklists, and free-trial renewals from screenshots using BYOK Vision AI, paired with one-tap RFC 5545 .ics calendar export, 48-hour local cancel alerts, and a Progress dashboard.',
+    technologies: [
+      'React Native',
+      'Expo',
+      'TypeScript',
+      'SQLite',
+      'BYOK Vision AI',
+      'Android',
+    ],
+    implementation:
+      'Built with React Native, Expo, and on-device expo-sqlite persistence. Stores BYOK Gemini/OpenAI/OpenRouter keys in Android Keystore via expo-secure-store with automatic provider failover, generates RFC 5545 .ics calendar files in TypeScript, and delivers consent-based OTA updates.',
+    challenges:
+      'Keeping multi-item screenshot extraction reliable across multiple vision providers with strict JSON validation, handling offline recurring task resets, and building an interactive SVG spotlight onboarding tour using live layout measurements.',
+    outcomes:
+      'Released v1.0.0 as a signed Android APK on GitHub Releases with full open-source code.',
+    repoUrl: 'https://github.com/roam-cmd/before48',
+    demoUrl: 'https://github.com/roam-cmd/before48/releases/tag/v1.0.0',
+    demoLabel: 'Release v1.0.0',
+    previewVariant: 'grid',
+    previewFile: 'scheduler.ts',
+    previewCode: `// 48h local alert & .ics export
+export function scheduleAlert(e: Evt) {
+  const at = subHours(e.dueAt, 48)
+  return pushLocal(e.title, at)
+}`,
   },
   {
     id: 'trimclick',

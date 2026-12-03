@@ -145,7 +145,10 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 rel={isExternalDemo ? 'noreferrer' : undefined}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-[var(--accent-fg)] transition-colors hover:bg-[var(--accent-hover)]"
               >
-                <span>{isExternalDemo ? 'Visit Live Site' : 'Preview'}</span>
+                <span>
+                  {project.demoLabel ??
+                    (isExternalDemo ? 'Visit Live Site' : 'Preview')}
+                </span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
             )}

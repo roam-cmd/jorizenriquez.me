@@ -122,7 +122,9 @@ export const ProjectCard = memo(function ProjectCard({
               rel={isExternalDemo ? 'noreferrer' : undefined}
               className="inline-flex min-h-[44px] items-center gap-1 rounded-lg border border-[var(--line-border)] px-3.5 py-2 text-xs font-medium text-[var(--accent)] transition-colors hover:border-[var(--accent)] hover:text-[var(--fg-primary)] sm:min-h-[38px] sm:px-3"
             >
-              <span>{isExternalDemo ? 'Live Site' : 'Preview'}</span>
+              <span>
+                {project.demoLabel ?? (isExternalDemo ? 'Live Site' : 'Preview')}
+              </span>
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
           )}

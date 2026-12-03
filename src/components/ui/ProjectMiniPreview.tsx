@@ -412,6 +412,104 @@ function renderMiniMockup(projectId: string) {
         </div>
       )
 
+    case 'before48':
+      return (
+        <div className="flex h-full flex-col justify-between gap-2 p-2.5">
+          {/* Top 3 Progress stat tiles */}
+          <div className="grid grid-cols-3 gap-1.5">
+            <div className="rounded-md border border-[rgba(var(--preview-accent-rgb),0.22)] bg-[var(--preview-surface)] px-2 py-1">
+              <div className="font-mono text-[7px] text-[var(--preview-muted)]">
+                Done Today
+              </div>
+              <div className="font-display text-[11px] font-bold text-[var(--preview-fg)]">
+                1
+              </div>
+            </div>
+            <div className="rounded-md border border-[rgba(var(--preview-accent-rgb),0.32)] bg-[var(--preview-surface)] px-2 py-1">
+              <div className="font-mono text-[7px] text-[var(--preview-muted)]">
+                Streak
+              </div>
+              <div className="font-display text-[11px] font-bold text-[var(--preview-accent)]">
+                1d
+              </div>
+            </div>
+            <div className="rounded-md border border-[rgba(var(--preview-accent-rgb),0.22)] bg-[var(--preview-surface)] px-2 py-1">
+              <div className="font-mono text-[7px] text-[var(--preview-muted)]">
+                Upcoming
+              </div>
+              <div className="font-display text-[11px] font-bold text-[var(--preview-fg)]">
+                0
+              </div>
+            </div>
+          </div>
+
+          {/* 12-week Activity Heatmap */}
+          <div className="rounded-md border border-white/10 bg-[var(--preview-chrome)] px-2 py-1.5">
+            <div className="mb-1 flex items-center justify-between font-mono text-[7px]">
+              <span className="text-[var(--preview-fg)]">Activity Heatmap</span>
+              <span className="text-[var(--preview-muted)]">12w</span>
+            </div>
+            <svg
+              viewBox="0 0 118 28"
+              className="h-7 w-full"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <defs>
+                <pattern
+                  id="before48-heatmap"
+                  width="10"
+                  height="7"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <rect
+                    width="8"
+                    height="5"
+                    rx="1"
+                    fill="rgba(255,255,255,0.1)"
+                  />
+                </pattern>
+              </defs>
+              <rect width="118" height="28" fill="url(#before48-heatmap)" />
+              <rect
+                x="110"
+                y="14"
+                width="8"
+                height="5"
+                rx="1"
+                fill="var(--preview-accent)"
+              />
+              <rect
+                x="100"
+                y="7"
+                width="8"
+                height="5"
+                rx="1"
+                fill="var(--preview-accent)"
+                fillOpacity="0.45"
+              />
+              <rect
+                x="90"
+                y="21"
+                width="8"
+                height="5"
+                rx="1"
+                fill="var(--preview-accent)"
+                fillOpacity="0.3"
+              />
+            </svg>
+          </div>
+
+          {/* Last 7 Days footer bar */}
+          <div className="flex items-center justify-between rounded-md border border-white/10 bg-[var(--preview-surface)] px-2 py-1 font-mono text-[7.5px]">
+            <span className="text-[var(--preview-muted)]">Last 7 Days</span>
+            <span className="rounded-full border border-[rgba(var(--preview-accent-rgb),0.4)] bg-[rgba(var(--preview-accent-rgb),0.14)] px-1.5 py-0.5 text-[var(--preview-accent)]">
+              100% · 0 missed
+            </span>
+          </div>
+        </div>
+      )
+
     default:
       return (
         <div className="flex h-full items-center justify-center p-2.5">
