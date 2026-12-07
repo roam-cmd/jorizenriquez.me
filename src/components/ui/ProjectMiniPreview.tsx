@@ -513,6 +513,56 @@ function renderMiniMockup(projectId: string) {
         </div>
       )
 
+    case 'afaiu':
+      return (
+        <div
+          className="flex h-full flex-col justify-between gap-1.5 p-2.5"
+          style={{
+            backgroundImage:
+              'linear-gradient(to right, rgba(var(--preview-accent-rgb), 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(var(--preview-accent-rgb), 0.08) 1px, transparent 1px)',
+            backgroundSize: '14px 14px',
+          }}
+        >
+          {/* Top date pill & controls */}
+          <div className="flex items-center justify-between">
+            <span className="rounded-full border border-white/15 bg-[var(--preview-chrome)] px-2 py-0.5 font-mono text-[7.5px] text-[var(--preview-fg)]">
+              Dec 07 · Mon
+            </span>
+            <div className="flex items-center gap-1 font-mono text-[8px] text-[var(--preview-muted)]">
+              <span className="rounded border border-white/10 bg-[var(--preview-chrome)] px-1">
+                +
+              </span>
+            </div>
+          </div>
+
+          {/* Monochrome Folder Card */}
+          <div className="rounded-lg border border-[rgba(var(--preview-accent-rgb),0.4)] bg-[var(--preview-surface)] p-2">
+            <div className="flex items-center justify-between font-mono text-[7px] text-[var(--preview-muted)]">
+              <span>FOLDER 01 / 01</span>
+              <span className="text-[var(--preview-accent)]">0/1 · 0%</span>
+            </div>
+            <p className="mt-1 font-display text-[10.5px] font-bold text-[var(--preview-fg)]">
+              Getting Started
+            </p>
+            <div className="mt-1.5 flex items-center justify-between rounded bg-[var(--preview-accent)] px-2 py-0.5 font-mono text-[7.5px] font-semibold text-[var(--preview-accent-fg)]">
+              <span>Open Folder</span>
+              <span>→</span>
+            </div>
+          </div>
+
+          {/* Filing-cabinet drawer tab */}
+          <div className="overflow-hidden rounded-md border border-white/15 bg-[var(--preview-chrome)]">
+            <div className="inline-flex items-center gap-2 rounded-br-md bg-[rgba(var(--preview-accent-rgb),0.18)] px-2 py-0.5 font-mono text-[6.5px] tracking-wider text-[var(--preview-accent)] uppercase">
+              <span>Getting Started</span>
+              <span className="opacity-75">0/1</span>
+            </div>
+            <div className="py-1 text-center font-mono text-[7px] tracking-[0.18em] text-[var(--preview-muted)] uppercase">
+              Library / 01 Folder
+            </div>
+          </div>
+        </div>
+      )
+
     default:
       return (
         <div className="flex h-full items-center justify-center p-2.5">

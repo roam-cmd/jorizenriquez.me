@@ -378,6 +378,40 @@ export function scheduleAlert(e: Evt) {
 }`,
   },
   {
+    id: 'afaiu',
+    title: 'AFAIU (As Far As I Understand)',
+    origin: 'Mobile Project',
+    period: 'December 2026',
+    tagline:
+      'Offline-first Android learning app turning notes into visual lessons, Feynman practice, and spaced repetition.',
+    summary:
+      'An offline-first Android learning app built around active recall and the Feynman Technique. Organizes visual, interactive lessons in a monochrome filing-cabinet library backed by local SQLite, with interactive diagrams, SM-2 spaced repetition, optional BYOK AI formatting, and FastAPI cloud sync.',
+    technologies: [
+      'React Native',
+      'Expo',
+      'TypeScript',
+      'SQLite',
+      'FastAPI',
+      'PostgreSQL',
+    ],
+    implementation:
+      'Built with React Native, Expo, TypeScript, Uniwind (Tailwind CSS v4), and local-first expo-sqlite storage, with Android Keystore BYOK AI keys (Gemini, OpenAI, Claude, OpenRouter) and an optional FastAPI + SQLModel + Neon PostgreSQL Last-Write-Wins delta sync API.',
+    challenges:
+      'Designing data-driven native renderers for interactive diagrams, terminal simulations, and Feynman warm-ups that run 100% offline while keeping SM-2 spaced repetition and delta cloud sync conflict-free.',
+    outcomes:
+      'Released v1.0.0 as a signed Android APK on GitHub Releases with full open-source mobile and backend code.',
+    repoUrl: 'https://github.com/roam-cmd/AFAIU',
+    demoUrl: 'https://github.com/roam-cmd/AFAIU/releases/tag/v1.0.0',
+    demoLabel: 'Release v1.0.0',
+    previewVariant: 'grid',
+    previewFile: 'feynman.ts',
+    previewCode: `// SM-2 spaced repetition & Feynman
+export function nextReview(c: Card) {
+  const days = sm2Interval(c.ease)
+  return scheduleDue(c.id, days)
+}`,
+  },
+  {
     id: 'trimclick',
     title: 'TrimClick',
     origin: 'Web Project',
